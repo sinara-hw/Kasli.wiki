@@ -2,7 +2,7 @@
 
 ## Overview
 
-Kasli is low-cost FPGA carrier, capable of controlling at least 8 [Eurocard extension modules](EEM).
+Kasli is low-cost FPGA carrier, capable of controlling at 12 [Eurocard extension modules](EEM).
 It can act as either an ARTIQ master, or as a slave connected to the master via DRTIO.
 
 Kasli offers:
