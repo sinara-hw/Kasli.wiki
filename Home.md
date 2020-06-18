@@ -1,5 +1,7 @@
 # Kasli EEM controller
 
+Design files (schematics, PCB layouts, BOMs) can be found at [Kasli/releases](https://github.com/sinara-hw/Kasli/releases).
+
 ## Overview
 
 Kasli is low-cost FPGA carrier, capable of controlling at 12 [Eurocard extension modules](https://github.com/sinara-hw/meta/wiki/EEM).
