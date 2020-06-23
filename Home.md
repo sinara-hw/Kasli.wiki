@@ -29,7 +29,7 @@ Front panel connections:
   * SFP2: DRTIO downstream
   * SFP3: DRTIO downstream or special purpose.
 * 1 micro USB for JTAG, serial console, I2C
-* 1 SMA to the clock recovery and clock distribution chip used as RTIO reference clock input in master/stand-alone mode (10 dBm sine/square)
+* 1 SMA to the clock recovery and clock distribution chip used as RTIO reference clock input in master/stand-alone mode (10 dBm sine/square max)
 * FBarrel connector for +12V power, used for Kasli and passed through to the EEM IDCs. Compatible with locking barrel connectors for increased ruggedness.
 
 ## EEM connectivity
