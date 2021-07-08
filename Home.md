@@ -35,7 +35,7 @@ Front panel connections:
 ## EEM connectivity
 
 * Eight EEM (0-7) available as 30 pin IDC connectors on Kasli
-* Four EEM (8-11) available on the 96 pin DIN 41612 connector
+* Four EEM (8-11) available on the 96 pin DIN 41612 connector (see [Kasli backplane adapter](https://github.com/sinara-hw/Kasli-backplane-adapter/releases/tag/v1.1))
 
 WARNING: Power down Kasli before plugging/unplugging EEMs. 
 
