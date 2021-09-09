@@ -71,3 +71,9 @@ WARNING: Power down Kasli before plugging/unplugging EEMs.
 * Several 30 pin IDC cables to connect EEM modules
 * 3U Subrack/crate
 * Computer and ARTIQ
+
+# Eratta
+## [v1.1](https://github.com/sinara-hw/Kasli/releases/tag/v1.1.1)
+- Schematic indicates flash is Cypress S25FL128S but some boards were stuffed with s25fl256s.
+
+
