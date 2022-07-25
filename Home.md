@@ -20,7 +20,7 @@ Kasli offers:
 Kasli v1.0 was designed and tested by Paweł Kulik as a Masters project at the Warsaw University of Technology under the supervision of Dr. Grzegorz Kasprowicz. 
 
 * [Master thesis proposal talk](https://github.com/sinara-hw/sinara/wiki/talks/pawel_kasli_mgr2.pdf) (2017)
-* [thesis](https://github.com/sinara-hw/Kasli/blob/master/pawel_kulik_kasli_thesis_2019_compressed.pdf) (2019)
+* [Thesis](https://github.com/sinara-hw/Kasli/blob/be0c0f38a97e059f8c695c2f3480d3d185f4b1cc/pawel_kulik_kasli_thesis_2019_compressed.pdf) (2019)
 
 ## Specification/initial design
 
