@@ -26,7 +26,7 @@ Kasli v1.0 was designed and tested by Paweł Kulik as a Masters project at the W
 
 Kasli is compatible with the Sinara [EEM standard](https://github.com/sinara-hw/meta/wiki/EEM). Its design is based on the discussion in [issue #129](https://github.com/m-labs/sinara/issues/129).
 
-Front panel connections:
+Front panel:
 * 3 SFP connectors for Ethernet (if Kasli is the master) and DRTIO (one upstream, two downstream). Each with a LED.
   * SFP1: [Ethernet](https://github.com/m-labs/misoc/issues/54) in stand-alone (if Kasli is master), DRTIO upstream otherwise
   * SFP2: DRTIO downstream
@@ -34,6 +34,9 @@ Front panel connections:
 * 1 micro USB for JTAG, serial console, I2C
 * 1 SMA to the clock recovery and clock distribution chip used as RTIO reference clock input in master/stand-alone mode (recommended input level: -5 dBm, absolute max input level 9 dBm sine/square)
 * FBarrel connector for +12V power, used for Kasli and passed through to the EEM IDCs. Compatible with locking barrel connectors for increased ruggedness.
+* Three LEDs: L1, L2 and L3.
+  * The gateware for the [```standalone``` variant](https://github.com/m-labs/artiq/blob/de6f44467ff0e34bdcd4df61694405241db684c5/artiq/gateware/targets/kasli_generic.py#L42) supports user leds: L1 is led0 and L2 is led1. 
+  * The gateware for the ```master``` and ```satellite``` variants use L1, L2 and L3 as status indicators for DRTIO over the SFP. 
 
 ## EEM connectivity
 
@@ -56,6 +59,12 @@ WARNING: Power down Kasli before plugging/unplugging EEMs.
 * Port 4 of the FT4232H available on an optional pin header
 * FPGA JTAG
 * 3 USER_LEDs
+
+# Kasli v2 differences
+* Three new dedicated User LEDs (not yet [fully supported](https://github.com/m-labs/artiq/issues/2245) by ARTIQ). 
+** led0 is on the PCB behind the front panel
+** led1 and led2 are on the front panel
+* New Err LED on the front panel that is set when the runtime paics. 
 
 # Accessories
 
