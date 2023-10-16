@@ -31,7 +31,8 @@ Front panel:
   * SFP1: [Ethernet](https://github.com/m-labs/misoc/issues/54) in stand-alone (if Kasli is master), DRTIO upstream otherwise
   * SFP2: DRTIO downstream
   * SFP3: DRTIO downstream or special purpose.
-* 1 micro USB for JTAG, serial console, I2C
+* 1 micro USB for JTAG, serial console and I2C (FTDI Quad RS232 HS)
+  * hardware distributors [take note](https://github.com/sinara-hw/Kasli-SOC/issues/77) of how to configure the FTDI chip 
 * 1 SMA to the clock recovery and clock distribution chip used as RTIO reference clock input in master/stand-alone mode (recommended input level: -5 dBm, absolute max input level 9 dBm sine/square)
 * FBarrel connector for +12V power, used for Kasli and passed through to the EEM IDCs. Compatible with locking barrel connectors for increased ruggedness.
 * Three LEDs: L1, L2 and L3.
@@ -64,7 +65,7 @@ WARNING: Power down Kasli before plugging/unplugging EEMs.
 * Three new dedicated User LEDs (not yet [fully supported](https://github.com/m-labs/artiq/issues/2245) by ARTIQ). 
 ** led0 is on the PCB behind the front panel
 ** led1 and led2 are on the front panel
-* New Err LED on the front panel that is set when the runtime paics. 
+* New Err LED on the front panel that is set when the runtime panics. 
 
 # Accessories
 
