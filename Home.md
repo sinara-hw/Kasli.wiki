@@ -15,7 +15,8 @@ Kasli offers:
 * four high speed 6 GB/s transcievers for Ethernet and DRTIO, and
 * up to 12 EEM ports for Eurocard Extension modules
 
-![Kasli v1.1 top](https://github.com/sinara-hw/sinara/wiki/images/Kasli_v1.1_top_small.jpg)
+![kasli v2.0.1 top](https://github.com/sinara-hw/Kasli/assets/9166701/e5411d0a-6985-4856-a57c-76559b885201)
+
 
 Kasli v1.0 was designed and tested by Paweł Kulik as a Masters project at the Warsaw University of Technology under the supervision of Dr. Grzegorz Kasprowicz. 
 
